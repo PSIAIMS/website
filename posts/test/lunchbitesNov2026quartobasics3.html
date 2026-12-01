@@ -84,7 +84,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-dd0ced5dec1c96611b9217b88e5c3f62.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-40c69d37ad40889001675d684e91f63e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -223,7 +223,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#start-with-a-standard-quarto-deck" id="toc-start-with-a-standard-quarto-deck" class="nav-link active" data-scroll-target="#start-with-a-standard-quarto-deck">Start with a standard Quarto deck</a></li>
   <li><a href="#choose-a-presentation-format" id="toc-choose-a-presentation-format" class="nav-link" data-scroll-target="#choose-a-presentation-format">Choose a presentation format</a></li>
   <li><a href="#see-what-you-can-add-to-a-deck" id="toc-see-what-you-can-add-to-a-deck" class="nav-link" data-scroll-target="#see-what-you-can-add-to-a-deck">See what you can add to a deck</a></li>
-  <li><a href="#try-the-revealjs-demo" id="toc-try-the-revealjs-demo" class="nav-link" data-scroll-target="#try-the-revealjs-demo">Try the RevealJS demo</a></li>
+  <li><a href="#run-the-demo-from-source" id="toc-run-the-demo-from-source" class="nav-link" data-scroll-target="#run-the-demo-from-source">Run the demo from source</a></li>
   <li><a href="#control-what-the-audience-sees" id="toc-control-what-the-audience-sees" class="nav-link" data-scroll-target="#control-what-the-audience-sees">Control what the audience sees</a></li>
   <li><a href="#useful-links" id="toc-useful-links" class="nav-link" data-scroll-target="#useful-links">Useful links</a>
   <ul class="collapse">
@@ -259,6 +259,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Tables and figures</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The settings between the <code>---</code> lines are the <strong>YAML header</strong>. <code>title</code> creates a title slide, and <code>format: revealjs</code> tells Quarto to build an HTML presentation. In this deck, every <code>##</code> heading starts a new slide. Use ordinary Markdown for slide content, such as <code>-</code> for a bullet or <code>**bold**</code> for emphasis.</p>
 <p>Click <strong>Render</strong> in RStudio or run <code>quarto render my-first-slides.qmd</code> in a terminal. Open <code>my-first-slides.html</code> in a browser and use the arrow keys to move between the title and the two content slides. The starter needs Quarto and a browser.</p>
+<p>Use the arrows in the preview to page through the rendered starter deck. <a href="slide-previews/my-first-slides.html">Open the starter slides full size</a></p>
+<iframe class="quarto-slide-preview" src="slide-previews/my-first-slides.html" title="Interactive preview of the starter Quarto presentation" width="960" height="540" loading="lazy" allowfullscreen="" data-external="1"></iframe>
 </section>
 <section id="choose-a-presentation-format" class="level2">
 <h2 class="anchored" data-anchor-id="choose-a-presentation-format">Choose a presentation format</h2>
@@ -293,6 +295,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="see-what-you-can-add-to-a-deck" class="level2">
 <h2 class="anchored" data-anchor-id="see-what-you-can-add-to-a-deck">See what you can add to a deck</h2>
 <p>The worked example uses participant counts from four fictional recruitment sites. It starts with an introductory slide and takes the same data through a code block, a table, a chart and a summary slide. Each slide gives you a specific feature to try.</p>
+<p>Advance through the deck below to see the bullets, code highlights and chart appear in sequence. <a href="slide-previews/quarto-slides_demo.html">Open the recruitment slides full size</a></p>
+<iframe class="quarto-slide-preview" src="slide-previews/quarto-slides_demo.html" title="Interactive preview of the four-site recruitment presentation" width="960" height="540" loading="lazy" allowfullscreen="" data-external="1"></iframe>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -329,9 +333,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </table>
 <p>The deck also uses <code>.notes</code> for speaker cues and YAML options for the theme and slide numbers.</p>
 </section>
-<section id="try-the-revealjs-demo" class="level2">
-<h2 class="anchored" data-anchor-id="try-the-revealjs-demo">Try the RevealJS demo</h2>
-<p>Use Quarto and R with the <code>knitr</code>, <code>rmarkdown</code> and <code>ggplot2</code> packages installed. Copy the complete example from the rendered article into a new file called <code>quarto-slides-demo.qmd</code>.</p>
+<section id="run-the-demo-from-source" class="level2">
+<h2 class="anchored" data-anchor-id="run-the-demo-from-source">Run the demo from source</h2>
+<p>Use Quarto and R with the <code>knitr</code>, <code>rmarkdown</code> and <code>ggplot2</code> packages installed. Copy the complete example from the rendered article into a new file called <code>quarto-slides_demo.qmd</code>.</p>
 <div class="callout callout-style-simple callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -454,9 +458,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <ol type="1">
-<li>Open <code>quarto-slides-demo.qmd</code> in RStudio and choose <strong>Render</strong>, or run <code>quarto render quarto-slides-demo.qmd</code> in a terminal.</li>
+<li>Open <code>quarto-slides_demo.qmd</code> in RStudio and choose <strong>Render</strong>, or run <code>quarto render quarto-slides_demo.qmd</code> in a terminal.</li>
 <li>Open the resulting HTML in a browser. Use the right arrow to step through the bullet points and code highlights, then reveal the chart.</li>
-<li>Press <strong>S</strong> for speaker view, <strong>O</strong> for the slide overview or <strong>F</strong> for fullscreen. If speaker view has trouble opening from a local file, run <code>quarto preview quarto-slides-demo.qmd</code> and use the preview URL. <a href="https://quarto.org/docs/presentations/revealjs/presenting.html">Presenting RevealJS slides</a></li>
+<li>Press <strong>S</strong> for speaker view, <strong>O</strong> for the slide overview or <strong>F</strong> for fullscreen. If speaker view has trouble opening from a local file, run <code>quarto preview quarto-slides_demo.qmd</code> and use the preview URL. <a href="https://quarto.org/docs/presentations/revealjs/presenting.html">Presenting RevealJS slides</a></li>
 </ol>
 <p>Quarto runs R when it builds the slides. With <code>embed-resources: true</code>, this demo produces a standalone HTML file that viewers can open without R.</p>
 </section>
@@ -522,6 +526,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>See how the IPUMS PMA team moved a workshop presentation from R Markdown to RevealJS. <a href="https://tech.popdata.org/pma-data-hub/posts/2022-07-01-ined-revealjs/">Slide Presentations in R with Quarto</a></li>
 <li>Explore slide layouts and presentation features in a training deck. <a href="https://nbisweden.github.io/raukr-2026/slides/demo/index.html">RaukR 2026: Quarto Slide Demonstration</a></li>
 </ul>
+<style>
+.quarto-slide-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #d8dee4;
+  border-radius: 0.375rem;
+  margin-bottom: 1.5rem;
+}
+</style>
 
 
 </section>
