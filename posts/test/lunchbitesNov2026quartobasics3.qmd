@@ -7,6 +7,9 @@ categories:
   - Open Source
   - Lunch Bites
   - Quarto
+resources:
+  - slide-previews/my-first-slides.html
+  - slide-previews/quarto-slides_demo.html
 format:
   html:
     code-copy: true
@@ -38,6 +41,12 @@ The settings between the `---` lines are the **YAML header**. `title` creates a 
 
 Click **Render** in RStudio or run `quarto render my-first-slides.qmd` in a terminal. Open `my-first-slides.html` in a browser and use the arrow keys to move between the title and the two content slides. The starter needs Quarto and a browser.
 
+Use the arrows in the preview to page through the rendered starter deck. [Open the starter slides full size](slide-previews/my-first-slides.html)
+
+```{=html}
+<iframe class="quarto-slide-preview" src="slide-previews/my-first-slides.html" title="Interactive preview of the starter Quarto presentation" width="960" height="540" loading="lazy" allowfullscreen data-external="1"></iframe>
+```
+
 ## Choose a presentation format
 
 | Format | Choose it when you need |
@@ -52,6 +61,12 @@ You can also print a RevealJS deck to PDF from the slide menu. If you render the
 
 The worked example uses participant counts from four fictional recruitment sites. It starts with an introductory slide and takes the same data through a code block, a table, a chart and a summary slide. Each slide gives you a specific feature to try.
 
+Advance through the deck below to see the bullets, code highlights and chart appear in sequence. [Open the recruitment slides full size](slide-previews/quarto-slides_demo.html)
+
+```{=html}
+<iframe class="quarto-slide-preview" src="slide-previews/quarto-slides_demo.html" title="Interactive preview of the four-site recruitment presentation" width="960" height="540" loading="lazy" allowfullscreen data-external="1"></iframe>
+```
+
 | Slide | What to look for |
 |---|---|
 | **What this deck shows** | Reveal the bullets one at a time with `.incremental`. |
@@ -62,9 +77,9 @@ The worked example uses participant counts from four fictional recruitment sites
 
 The deck also uses `.notes` for speaker cues and YAML options for the theme and slide numbers.
 
-## Try the RevealJS demo
+## Run the demo from source
 
-Use Quarto and R with the `knitr`, `rmarkdown` and `ggplot2` packages installed. Copy the complete example from the rendered article into a new file called `quarto-slides-demo.qmd`.
+Use Quarto and R with the `knitr`, `rmarkdown` and `ggplot2` packages installed. Copy the complete example from the rendered article into a new file called `quarto-slides_demo.qmd`.
 
 ::: {.callout-note collapse="true" appearance="simple"}
 ## Complete slide source
@@ -179,9 +194,9 @@ Point to the total of 60, the table and the chart. Open the source to show how i
 ````
 :::
 
-1. Open `quarto-slides-demo.qmd` in RStudio and choose **Render**, or run `quarto render quarto-slides-demo.qmd` in a terminal.
+1. Open `quarto-slides_demo.qmd` in RStudio and choose **Render**, or run `quarto render quarto-slides_demo.qmd` in a terminal.
 2. Open the resulting HTML in a browser. Use the right arrow to step through the bullet points and code highlights, then reveal the chart.
-3. Press **S** for speaker view, **O** for the slide overview or **F** for fullscreen. If speaker view has trouble opening from a local file, run `quarto preview quarto-slides-demo.qmd` and use the preview URL. [Presenting RevealJS slides](https://quarto.org/docs/presentations/revealjs/presenting.html)
+3. Press **S** for speaker view, **O** for the slide overview or **F** for fullscreen. If speaker view has trouble opening from a local file, run `quarto preview quarto-slides_demo.qmd` and use the preview URL. [Presenting RevealJS slides](https://quarto.org/docs/presentations/revealjs/presenting.html)
 
 Quarto runs R when it builds the slides. With `embed-resources: true`, this demo produces a standalone HTML file that viewers can open without R.
 
@@ -214,3 +229,17 @@ If a chart crowds the slide, check the aspect ratio from `fig-width` and `fig-he
 - Browse a live deck with examples of R chunks, figures and layout options. [Nicola Rennie: What Can I Do with Quarto?](https://nrennie.rbind.io/talks/oxford-r-user-quarto/slides.html)
 - See how the IPUMS PMA team moved a workshop presentation from R Markdown to RevealJS. [Slide Presentations in R with Quarto](https://tech.popdata.org/pma-data-hub/posts/2022-07-01-ined-revealjs/)
 - Explore slide layouts and presentation features in a training deck. [RaukR 2026: Quarto Slide Demonstration](https://nbisweden.github.io/raukr-2026/slides/demo/index.html)
+
+```{=html}
+<style>
+.quarto-slide-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #d8dee4;
+  border-radius: 0.375rem;
+  margin-bottom: 1.5rem;
+}
+</style>
+```
