@@ -225,7 +225,6 @@ If a chart crowds the slide, check the aspect ratio from `fig-width` and `fig-he
 
 ### Worked examples
 
-- See R and Python share data in a single slide deck through `reticulate`. [Nicola Rennie: Combining R and Python with Quarto](https://nrennie.rbind.io/blog/combining-r-and-python-with-reticulate-and-quarto/)
 - Browse a live deck with examples of R chunks, figures and layout options. [Nicola Rennie: What Can I Do with Quarto?](https://nrennie.rbind.io/talks/oxford-r-user-quarto/slides.html)
 - See how the IPUMS PMA team moved a workshop presentation from R Markdown to RevealJS. [Slide Presentations in R with Quarto](https://tech.popdata.org/pma-data-hub/posts/2022-07-01-ined-revealjs/)
 - Explore slide layouts and presentation features in a training deck. [RaukR 2026: Quarto Slide Demonstration](https://nbisweden.github.io/raukr-2026/slides/demo/index.html)
