@@ -1,0 +1,106 @@
+---
+title: "Recruitment across four sites"
+subtitle: "Open-Source Lunch Bites, Quarto Basics 3"
+format:
+  revealjs:
+    theme: simple
+    embed-resources: true
+    slide-number: true
+    width: 1280
+    height: 720
+    auto-stretch: false
+    code-overflow: wrap
+execute:
+  echo: false
+  message: false
+---
+
+## What this deck shows
+
+::: {.incremental}
+- Show the R code and highlight the lines you are explaining.
+- Generate a table and reveal a chart beside its code.
+- Present the results together on one slide.
+:::
+
+::: {.notes}
+Advance once per bullet. Introduce the example as a synthetic set of recruitment counts.
+:::
+
+## Four fictional recruitment sites
+
+```{r}
+#| echo: true
+#| code-line-numbers: "1-4|2|3"
+recruitment <- data.frame(
+  Site = c("North", "South", "East", "West"),
+  Participants = c(12, 18, 14, 16)
+)
+```
+
+Each row has a site name and a participant count.
+
+::: {.notes}
+Advance to highlight the site names, then the counts. Point out that this block runs when Quarto renders the deck.
+:::
+
+## Show the counts as a table
+
+```{r}
+#| echo: true
+knitr::kable(recruitment)
+```
+
+## Reveal a chart beside the code
+
+```{r}
+#| echo: true
+#| output-location: column-fragment
+#| fig-width: 6
+#| fig-height: 4
+#| out-width: 100%
+#| fig-alt: "Bar chart of participant counts for North, South, East and West."
+library(ggplot2)
+recruitment_plot <- ggplot(recruitment,
+    aes(Site, Participants)) +
+  geom_col(fill = "#168C85") +
+  scale_x_discrete(
+    limits = recruitment$Site) +
+  labs(x = NULL) +
+  theme_minimal(base_size = 16)
+recruitment_plot
+```
+
+::: {.notes}
+Advance once to reveal the chart. Show how the same data frame supplies both the table and the bars.
+:::
+
+## Present the results on one slide {.smaller}
+
+```{r}
+#| include: false
+total <- sum(recruitment$Participants)
+```
+
+**`r total` participants** across four fictional sites.
+
+:::: {.columns}
+::: {.column width="40%"}
+```{r}
+knitr::kable(recruitment)
+```
+:::
+::: {.column width="56%"}
+```{r}
+#| fig-width: 6
+#| fig-height: 4
+#| out-width: 100%
+#| fig-alt: "North has 12 participants, South has 18, East has 14 and West has 16."
+recruitment_plot
+```
+:::
+::::
+
+::: {.notes}
+Point to the total of 60, the table and the chart. Open the source to show how inline R puts the number into the sentence.
+:::
